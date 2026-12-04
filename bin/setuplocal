@@ -30,9 +30,9 @@ fail()  { echo -e "${RED}[setuplocal]${NC} $*"; exit 1; }
 # ── 1. Ruby via mise ────────────────────────────────────────────────────────
 info "Checking Ruby..."
 
-# Accept optional Ruby version from argument, default 3.4.10
+# Accept optional Ruby version from argument, default 3.4.13
 # Minimum is 3.4 -- see the MINIMUM_RUBY check below for why.
-DEFAULT_RUBY="3.4.10"
+DEFAULT_RUBY="3.4.13"
 TARGET_RUBY="${1:-$DEFAULT_RUBY}"
 MINIMUM_RUBY="3.4"
 
