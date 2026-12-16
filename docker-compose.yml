@@ -73,6 +73,10 @@ services:
         condition: service_healthy
       redis:
         condition: service_started
+      # bin/dbsetup creates the test DB last; without this, `up --wait` can
+      # return (and rspec run) before rails_zen_test exists.
+      rails_startup:
+        condition: service_completed_successfully
     stdin_open: true
     tty: true
     healthcheck:
